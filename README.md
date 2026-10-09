@@ -10,4 +10,4 @@ Data Science undergrad (CSE, MUJ) building ML and GenAI projects with Python, SQ
 Python · SQL · Pandas · scikit-learn · Tableau · Streamlit · Flask
 
 ## Reach me
-[LinkedIn](www.linkedin.com/in/avni-singh-) · avnisy12@gmail.com
+[LinkedIn](www.linkedin.com/in/avnisingh12) · avnisy12@gmail.com
